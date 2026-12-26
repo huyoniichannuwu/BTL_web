@@ -13,7 +13,7 @@
 3. Dừng: máy chủ lưu mốc kết thúc, kiểm tra thời lượng.
 4. Nhân viên xác nhận thì tạo một bản ghi nháp liên kết với timer.
 
-Số timer chạy cùng lúc: **1 timer mỗi người**, phải dừng task đang chạy trước khi bắt đầu task khác (câu 7A, thầy đã chốt).
+Số timer chạy cùng lúc: **1 timer mỗi người**, phải dừng task đang chạy trước khi bắt đầu task khác (nhóm chốt).
 
 ### Ca kiểm tra
 | Mã | Tình huống | Mong đợi | Trạng thái |
