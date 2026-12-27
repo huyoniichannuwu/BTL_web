@@ -23,7 +23,7 @@ Số timer chạy cùng lúc: **1 timer mỗi người**, phải dừng task đa
 | TC-03 | Đang có timer, bắt đầu timer khác | Bị từ chối | Đã chạy, ra 409 (ảnh B1.1) |
 | TC-04 | Ca 22:00–02:00 | Một bản ghi gốc, hai dòng ngày, mỗi dòng 120 phút | Chưa chạy |
 
-### Ảnh chạy thử (code ở nhánh `nam-code`)
+### Ảnh chạy thử (code ở nhánh `nam`)
 Bắt đầu TASK-B khi TASK-A đang chạy: 409.
 
 ![B1.1](b1-409.png)
@@ -104,6 +104,6 @@ Giới hạn: kết quả chỉ xác nhận quy tắc của bản nháp mẫu, k
 | Đơn giá, tính phí | Theo hợp đồng và phiên bản đơn giá; thiếu căn cứ thì chờ xử lý |
 | AI | Vẫn làm thiết kế theo đề; dừng huấn luyện đến khi có nguồn dữ liệu được phép dùng |
 | Bảng mới, hệ CSDL | Dùng migration riêng của module, kiểm thử MySQL; hỏi thầy mẫu khai báo Config |
-
 ## Giới hạn
-Code B1, B2 là bản thử, nằm ở nhánh `nam-code`, không nằm trong PR này. Người duyệt và giờ đã duyệt của B2 là dữ liệu giả; chưa nối MF-03 và Invoicing; chưa kiểm tra quyền trên task.
+Code B1, B2 là bản thử, nằm ở nhánh `nam`, không nằm trong PR này. Người duyệt và giờ đã duyệt của B2 là dữ liệu giả; chưa nối MF-03 và Invoicing; chưa kiểm tra quyền trên task.
+
