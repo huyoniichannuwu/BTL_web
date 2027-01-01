@@ -2,7 +2,7 @@
 
 **W4 · 24/12/2026 · Bản để nhóm và giảng viên xem xét**
 
-Nhóm chọn phương án B, hướng tới 9–10 điểm và triển khai đủ **5 luồng nghiệp vụ cùng 2 luồng AI**. Mục tiêu điểm là định hướng của nhóm. Kết quả chấm và nghiệm thu do giảng viên quyết định.
+Nhóm em triển khai đủ **5 luồng nghiệp vụ cùng 2 luồng AI**. Mục tiêu điểm là định hướng của nhóm. Kết quả chấm và nghiệm thu do giảng viên quyết định.
 
 **Trạng thái hiện tại.** Cả bốn thành viên đã mở được trang mẫu. Bản mã nguồn nhóm được đối chiếu ở commit `54394d0`. [Route hiện có](Routes/web.php) dẫn tới `/modules/timesheets/examples`. Màn hình dùng dữ liệu thực hành `training_*`, chưa chứng minh các luồng thật hoặc hai mô hình đã chạy. Tài liệu này mô tả thiết kế, chưa có migration hay kết quả nghiệm thu kèm theo.
 
@@ -14,10 +14,10 @@ Dùng luôn mã MF để theo dõi thay đổi. Phân công theo bảng W4. Nhó
 
 | Phụ trách | Mã | Phần bàn giao cho nhóm |
 | --- | --- | --- |
-| TV1, nhóm trưởng | MF-03 | Kỳ tuần, lần nộp, kết quả duyệt từng dòng và tổng đã duyệt cho MF-04/05. |
-| TV2 | MF-02, MF-04 | Bộ đếm trả bản ghi cho MF-01. Phiếu điều chỉnh giữ liên kết tới giờ gốc và hóa đơn nếu có. |
-| TV3 | MF-01, MF-06 | Ghi giờ, tách theo ngày và gợi ý task. Bàn giao dòng đủ dữ liệu để nộp. |
-| TV4 | MF-05, MF-07 | Phần giờ đủ điều kiện chuyển phí, mô tả có nguồn và kết quả bàn giao. |
+| Huỳnh Gia Huy (nhóm trưởng) | MF-03 | Kỳ tuần, lần nộp, kết quả duyệt từng dòng và tổng đã duyệt cho MF-04/05. |
+| Trần Hữu Nam | MF-02, MF-04 | Bộ đếm trả bản ghi cho MF-01. Phiếu điều chỉnh giữ liên kết tới giờ gốc và hóa đơn nếu có. |
+| Phan Cảnh Hậu | MF-01, MF-06 | Ghi giờ, tách theo ngày và gợi ý task. Bàn giao dòng đủ dữ liệu để nộp. |
+| Lâm Minh Phú | MF-05, MF-07 | Phần giờ đủ điều kiện chuyển phí, mô tả có nguồn và kết quả bàn giao. |
 
 ## 2. Truy vết yêu cầu
 
@@ -48,7 +48,7 @@ Dẫn theo [danh mục nguồn của dự án](../../REFERENCE_SOURCES.md) và m
 
 ## 4. Quyết định từ phỏng vấn và phần cần xác nhận
 
-Các lựa chọn của nhóm dưới đây làm căn cứ thiết kế. Với các chính sách cần xác nhận theo mục 9 và 11, nhóm trình thầy trước khi áp dụng làm quy tắc bắt buộc.
+Các lựa chọn của nhóm dưới đây làm căn cứ thiết kế. Với các chính sách cần xác nhận theo mục 9 và 11, nhóm trình thầy trước khi áp dụng làm quy tắc bắt buộc. file phỏng vấn thành viên nhóm: https://docs.google.com/document/d/1ZdqyTSZEmmOqE51T2qElc44FX9ejJY9pexfgEc_L9yY/edit?usp=drive_link
 
 | Câu | Nhóm chọn | Cách xử lý trong thiết kế |
 | --- | --- | --- |
